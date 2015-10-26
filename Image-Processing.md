@@ -1,0 +1,1 @@
+This will detail the methods used for image processing.
