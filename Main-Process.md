@@ -18,6 +18,7 @@ def webcamTest():
 
 #Runs on each Frame
 It is important that this process be run in a try, else statement so that it always returns an image regardless of whether or not it finds the border at any given time. When it finds the border it should stop and present the processed image. The main process consists of finding the focus points, sorting them, classifying them (corners, reference by shape, markers by shape and fill), sorting the corners + reference, fixing the perspective using the sort as the border, and the reference as a corner, cropping the image by a percent of its width, and finally filtering it for the end result.
+```python
 def imageTest(img, video = False):
 	"""Runs a detection test on an image and displays the result"""
 	fp, shapes, depth = detect(img)
@@ -34,6 +35,7 @@ def imageTest(img, video = False):
 		out = img
 	cv2.imshow('img',out)
 	if not video: cv2.waitKey(0)
+```
 
 #Detection of Polygons and Focus Points
 ```python
