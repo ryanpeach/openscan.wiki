@@ -17,7 +17,7 @@ def webcamTest():
 ```
 
 #Runs on each Frame
-It is important that this process be run in a try, else statement so that it always returns an image regardless of whether or not it finds the border at any given time. When it finds the border it should stop and present the processed image. The main process consists of finding the focus points, sorting them, classifying them (corners, reference by shape, markers by shape and fill), sorting the corners + reference, fixing the perspective using the sort as the border, and the reference as a corner, cropping the image by a percent of its width, and finally filtering it for the end result.
+It is important that this process be run in a try, else statement so that it always returns an image regardless of whether or not it finds the border at any given time. When it finds the border it should stop and present the processed image. The main process consists of finding the focus points, sorting them, classifying them, sorting the corners + reference, fixing the perspective using the sort as the border, and the reference as a corner, cropping the image by a percent of its width, and finally filtering it for the end result.
 ```python
 def imageTest(img, video = False):
 	"""Runs a detection test on an image and displays the result"""
@@ -37,7 +37,8 @@ def imageTest(img, video = False):
 	if not video: cv2.waitKey(0)
 ```
 
-#Detection of Polygons and Focus Points
+#Detection of Polygons & Focus
+Detecting the polygons, focus points, and classifying them are the basic pre-requisites of all processing this app requires.
 ```python
 def detect(img):
 	"""Detects the polygons and returns their focus points along with their classifying shapes"""
@@ -47,8 +48,8 @@ def detect(img):
 	return fp, shapes, depth
 ```
 
-#Classification of Focus Points
-Needs to be separated out as its own method.
+##Classification of Focus Points
+Needs to be separated out as its own method. Needs to find corners, reference by shape, and markers by shape and fill.
 
 #Draw Outlines over Image
 This method draws all the focus points colored randomly by their shape over top of the given image.
