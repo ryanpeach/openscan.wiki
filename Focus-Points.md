@@ -8,7 +8,9 @@ By convention, focus points are 1x1x.1" square contours which contain a smaller 
 
 #Varieties
 ##Corners
+
 ![](https://github.com/ryanpeach/openscan/blob/master/assets/focus/SquareSquare2.png)
+
 Corners are always defined as a square within a square. They have a depth of 3, a shape of 4, and are filled.
 
 ##Reference Corner
