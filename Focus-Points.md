@@ -12,9 +12,13 @@ By convention, focus points are 1x1x.1" square contours which contain a smaller 
 Corners are always defined as a square within a square. They have a depth of 3, a shape of 4, and are filled.
 
 ##Reference Corner
+
 ![](https://github.com/ryanpeach/openscan/blob/master/assets/focus/SquareSquare1.png)
+
 Reference corners mark the top left of a page, and are always defined as a square within a square. They have a depth greater than or equal to 4, a shape of 4, and are unfilled. ~~These can optionally be made other shapes to activate specific cloud service features.~~(feature in the works)
 
 ##Selection Box
+
 ![](https://github.com/ryanpeach/openscan/blob/master/assets/focus/SquareTri1.png)
+
 Selection boxes are optional unfilled focus points which can be filled in by the user to activate a variety of cloud service integration features for any particular page.
