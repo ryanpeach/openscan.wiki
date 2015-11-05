@@ -33,7 +33,7 @@ All files should have a header containing of the following format:
 ```cpp
 /**
  * <Filename.type>
- * @Description <Description>
+ * <Description>
  */
 ```
 ##Methods
