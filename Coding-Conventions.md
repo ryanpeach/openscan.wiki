@@ -51,3 +51,5 @@ All methods should have a header containing of the following format:
  * @Complexity <Min Complexity>, <Average Complexity>, <Max Complexity>
  */
 ```
+
+**ALWAYS** include an exception-condition if one exists.
