@@ -7,7 +7,14 @@ We believe fundamentally that document scanning should above all be *simple,* *f
 #How to Contribute
 Currently we are working on the C++ implementation, proper code testing, commenting, and optimization are required.
 
-A working python implementation exists on the master branch. script.py, when run, will open a webcam window. Print ScanTemplate.pdf from the assets folder, and hold it up to your camera with all corners visible. Flatten it and move it around, eventually the app should find an acceptable frame, draw the border around the image, and pop up with a scan of the image. *Press q to exit.*
+A working python implementation exists on the master branch. script.py, when run, will open a webcam window. Print ScanTemplate.pdf from the assets folder, and hold it up to your camera with all corners visible. Flatten it and move it around, eventually the app should find an acceptable frame, draw the border around the image, and pop up with a scan of the image. *Press q to exit.*   
+On Unix systems for the first time you need to build the dependant files by issuing the following command.   
+$./dependencies.sh   
+If any error is encountered try running it again.   
+After successful completion of building the dependencies you can test run by issuing the following command.   
+$ python script.py   
+Note - To close the Capture and Preview window you may need to hold down the 'q' key for a few seconds in order for the the application to detect it.   
+
 
 Contact Ryan Peach at ryan.peach@outlook.com for further instructions.
 
