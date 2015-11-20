@@ -21,7 +21,7 @@ Contact Ryan Peach at ryan.peach@outlook.com for further instructions.
 ##Features to Work On
 Features which I do not currently have time for which others can implement:
  - [ ] Sharpness detection so that only images which are in focus will be accepted. A method for this should be implemented in capture.cpp
- - [ ] Scanning non-template images. I am already working on this as an alternative, but in the end this should be just as well developed as the main application.
+ - [x] Scanning non-template images. I am already working on this as an alternative, but in the end this should be just as well developed as the main application.
  - [ ] Detection and recognition of optional fill-points, which are basically focus points with an un-filled polygon in their center which are printed on the border of the page which the user can fill in by pencil or pen to select a cloud service they would prefer the page to be auto-uploaded to.
  - [ ] Better output filters for color and drawings.
  - [ ] A custom page generation application for multiple paper sizes, optional margins, optional custom focus points, and scanning behavior for different detects.
@@ -31,7 +31,7 @@ Features which I do not currently have time for which others can implement:
 ##Timeline
 This app should be in alpha by the end of the month. Current code for Desktop is available in Python on the master branch, and C++ implementation is currently in the works.
  - [x] Create working demo in Python.
- - [ ] Create working C++ implementation.
+ - [x] Create working C++ implementation.
  - [ ] Create alpha Android application.
  - [ ] Refine into full application.
 
